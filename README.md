@@ -33,6 +33,5 @@ This job simulation focused on developing data visualisation skills, understandi
 - Creating effective visualisations for executive-level presentations.
 - Communicating analytical findings to support business decisions.
 
-## Certificate
 
 
