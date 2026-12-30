@@ -39,4 +39,3 @@ Successfully completed the Tata Group Data Visualisation Job Simulation on Forag
 
 **Platform:** [Forage](https://www.theforage.com/)
 
-**Completion Date:** December 2026
