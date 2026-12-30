@@ -37,5 +37,4 @@ This job simulation focused on developing data visualisation skills, understandi
 
 Successfully completed the Tata Group Data Visualisation Job Simulation on Forage.
 
-**Platform:** [Forage](https://www.theforage.com/)
 
